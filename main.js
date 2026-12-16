@@ -14,38 +14,33 @@ let themeVars = [
   "--button_box",
 ];
 let darkTheme = [];
-(themeVars.forEach((element) => {
+themeVars.forEach((element) => {
   darkTheme.push(rootvars.getPropertyValue(element));
-}),
+});
 
-console.log(darkTheme));
-
-let lightTheme= ['#b2bfde', '#a0abcf', '#70789e', 'rgba(0, 0, 0, 0.18)', '#000000', '#000000', 'rgba(0, 0, 0, 0.75)','#8d98be','#6d789b', '' ]
+let lightTheme = [
+  "#b2bfde",
+  "#a0abcf",
+  "#70789e",
+  "rgba(0, 0, 0, 0.18)",
+  "#000000",
+  "#000000",
+  "rgba(0, 0, 0, 0.75)",
+  "#8d98be",
+  "#6d789b",
+  "",
+];
 
 function themechange() {
-  if(theme=="light"){
-    for(let i=0; i<themeVars.length;i++){
-      root.style.setProperty(themeVars[i], darkTheme[i])
+  if (theme == "light") {
+    for (let i = 0; i < themeVars.length; i++) {
+      root.style.setProperty(themeVars[i], darkTheme[i]);
     }
-    theme ="dark"
-  }
-  else{
-    for(let i=0; i<themeVars.length;i++){
-      root.style.setProperty(themeVars[i], lightTheme[i])
+    theme = "dark";
+  } else {
+    for (let i = 0; i < themeVars.length; i++) {
+      root.style.setProperty(themeVars[i], lightTheme[i]);
     }
-    theme ="light"
-  }
-}
-
-function currentTheme(){
-  if(theme=="light"){
-    for(let i=0; i<themeVars.length;i++){
-      root.style.setProperty(themeVars[i], darkTheme[i])
-    }
-  }
-  else{
-    for(let i=0; i<themeVars.length;i++){
-      root.style.setProperty(themeVars[i], lightTheme[i])
-    }
+    theme = "light";
   }
 }

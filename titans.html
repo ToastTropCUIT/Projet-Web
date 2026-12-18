@@ -14,28 +14,32 @@
   <body>
     <!-- En-tête : logo, navigation principale et lien vers le jeu. -->
     <header>
+      <button onclick="toggleNavMenu()">Menu</button>
       <a
         href="https://www.ea.com/fr/games/titanfall/titanfall-2"
         target="_blank"
         ><img src="images/logo_titanfall2.png" alt=""
       /></a>
       <!-- Liens de navigation entre les pages du site. -->
-      <div class="liens">
-        <a href="index.html">Home</a>
-        <a href="titans.html">Titans</a>
-        <a href="arme.html">Weapons</a>
-      </div>
+
       <a
         href="https://www.ea.com/fr/games/titanfall/titanfall-2"
         target="_blank"
       >
         <button>Play</button>
       </a>
-      <button onclick="themechange()">Changer de theme</button>
+
+      
     </header>
 
     <!-- Contenu principal de la page des équipements et des Titans. -->
     <main>
+      <div class="liens">
+        <a href="index.html">Home</a><br>
+        <a href="titans.html">Titans</a><br>
+        <a href="arme.html">Weapons</a><br>
+        <button onclick="themechange()">Changer de theme</button>
+      </div>
       <!-- Chaque section présente les capacités et les améliorations d'un Titan. -->
       <!-- Équipements communs à tous les Titans. -->
       <section class="section">

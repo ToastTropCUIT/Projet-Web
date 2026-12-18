@@ -31,6 +31,8 @@ let lightTheme = [
   "",
 ];
 
+let burgerDisplay = document.getElementsByClassName("liens");
+
 function themechange() {
   if (theme == "light") {
     for (let i = 0; i < themeVars.length; i++) {
@@ -42,5 +44,14 @@ function themechange() {
       root.style.setProperty(themeVars[i], lightTheme[i]);
     }
     theme = "light";
+  }
+}
+
+function toggleNavMenu() {
+  console.log(burgerDisplay[0].style);
+  if (root.style.getPropertyValue("--boxvisibility") == "none")
+    root.style.setProperty("--boxvisibility","block")
+  else {
+    root.style.setProperty("--boxvisibility","none")
   }
 }

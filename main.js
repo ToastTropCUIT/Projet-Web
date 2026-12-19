@@ -48,10 +48,5 @@ function themechange() {
 }
 
 function toggleNavMenu() {
-  console.log(burgerDisplay[0].style);
-  if (root.style.getPropertyValue("--boxvisibility") == "none")
-    root.style.setProperty("--boxvisibility","block")
-  else {
-    root.style.setProperty("--boxvisibility","none")
-  }
+  document.querySelector(".liens").classList.toggle("ouvert");
 }

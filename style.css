@@ -173,9 +173,16 @@ h1 {
 }
 
 .tab {
+  display: flex;
   overflow: hidden;
-  border: 1px solid #ccc;
-  background-color: #f1f1f1;
+  border: 1px solid var(--fond-sombre);
+  background-color: var(--fond);
+  color: var(--text);
+  justify-content:center;
+  align-items: center;
+  margin-top: 0;
+  padding-top: 0;
+  border: 0;
 }
 
 .tab button {
@@ -186,21 +193,23 @@ h1 {
   cursor: pointer;
   padding: 14px 16px;
   transition: 0.3s;
+  color: var(--text);
+  font-size: larger;
 }
 
 .tab button:hover {
-  background-color: #ddd;
+  background-color: var(--fond-sombre);
 }
 
 
 .tab button.active {
-  background-color: #ccc;
+  background-color: var(--fond-clair);
 }
 
 .tabcontent {
   display: none;
   padding: 6px 12px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--fond-clair);
   border-top: none;
   animation: fadeEffect 1s;
 }
@@ -208,6 +217,10 @@ h1 {
 @keyframes fadeEffect {
   from {opacity: 0;}
   to {opacity: 1;}
+}
+
+#secondary{
+  display:none;
 }
 
 /* Gestion de l'affichage de l'ensemble des statistiques de l'arme */
